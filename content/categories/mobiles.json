@@ -1,0 +1,9 @@
+{
+  "id": "mobiles",
+  "slug": "mobiles",
+  "title": "Mobiles & Tablets",
+  "description": "Browse mobiles & tablets offers from our shopping platforms.",
+  "icon": "Smartphone",
+  "enabled": true,
+  "order": 0
+}

@@ -1,0 +1,557 @@
+# GitHub repository and branch are set during deployment.
+backend:
+  name: "github"
+  repo: "Thousif9747/nammacashback"
+  branch: "main"
+local_backend: true
+publish_mode: "editorial_workflow"
+media_folder: "public/uploads"
+public_folder: "/uploads"
+logo_url: "/icons/bag.svg"
+collections:
+  - name: "products"
+    label: "Products and Deals"
+    folder: "content/products"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Product name"
+        name: "title"
+        widget: "string"
+      - label: "Original affiliate URL"
+        name: "affiliate_url"
+        widget: "string"
+        hint: "Paste the full HTTPS link, including tracking parameters. Only domains approved for the selected store pass validation."
+        pattern: ["^https://[^\\s]+$", "Enter a full HTTPS URL."]
+      - label: "Shopping platform"
+        name: "platform_id"
+        widget: "relation"
+        collection: "platforms"
+        search_fields: ["title", "id"]
+        value_field: "id"
+        display_fields: ["title"]
+      - label: "Category"
+        name: "category_id"
+        widget: "relation"
+        collection: "categories"
+        search_fields: ["title", "id"]
+        value_field: "id"
+        display_fields: ["title"]
+      - label: "Main image"
+        name: "image_url"
+        widget: "image"
+      - label: "Status"
+        name: "status"
+        widget: "select"
+        options: ["draft", "active", "archived"]
+        default: "draft"
+      - label: "Stable ID"
+        name: "id"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Permanent page slug"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Brand"
+        name: "brand"
+        widget: "string"
+        required: false
+      - label: "Additional images"
+        name: "additional_images"
+        widget: "list"
+        required: false
+        field:
+          label: "Image"
+          name: "image"
+          widget: "image"
+      - label: "Description"
+        name: "description"
+        widget: "markdown"
+      - label: "Key highlights"
+        name: "highlights"
+        widget: "list"
+        required: false
+      - label: "Original price (INR)"
+        name: "original_price"
+        widget: "number"
+        required: false
+        value_type: "float"
+        min: 0.01
+      - label: "Offer price (INR)"
+        name: "offer_price"
+        widget: "number"
+        required: false
+        value_type: "float"
+        min: 0.01
+      - label: "Show verified prices"
+        name: "show_price"
+        widget: "boolean"
+        default: false
+        required: false
+      - label: "Price verified at"
+        name: "price_verified_at"
+        widget: "datetime"
+        required: false
+      - label: "Search keywords"
+        name: "keywords"
+        widget: "list"
+        required: false
+      - label: "Featured"
+        name: "is_featured"
+        widget: "boolean"
+        default: false
+        required: false
+      - label: "Trending"
+        name: "is_trending"
+        widget: "boolean"
+        default: false
+        required: false
+      - label: "Expires at"
+        name: "expires_at"
+        widget: "datetime"
+        required: false
+      - label: "Publication time"
+        name: "published_at"
+        widget: "datetime"
+      - label: "Last updated"
+        name: "updated_at"
+        widget: "datetime"
+      - label: "SEO title"
+        name: "seo_title"
+        widget: "string"
+        required: false
+      - label: "SEO description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+      - label: "Demonstration listing"
+        name: "demo"
+        widget: "boolean"
+        default: false
+        required: false
+    summary: "{{title}} · {{fields.status}}"
+    sortable_fields: ["title", "published_at", "updated_at", "status"]
+    view_filters:
+      - label: "Active"
+        field: "status"
+        pattern: "active"
+      - label: "Draft"
+        field: "status"
+        pattern: "draft"
+      - label: "Archived"
+        field: "status"
+        pattern: "archived"
+      - label: "Demo"
+        field: "demo"
+        pattern: true
+  - name: "platforms"
+    label: "Shopping Platforms"
+    folder: "content/platforms"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Stable ID"
+        name: "id"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Page slug"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Name"
+        name: "title"
+        widget: "string"
+      - label: "Description"
+        name: "description"
+        widget: "text"
+      - label: "Retailer website"
+        name: "website"
+        widget: "string"
+      - label: "Approved hostnames"
+        name: "domains"
+        widget: "list"
+      - label: "Authorised logo"
+        name: "logo"
+        widget: "image"
+        required: false
+      - label: "Enabled"
+        name: "enabled"
+        widget: "boolean"
+        default: true
+      - label: "Display order"
+        name: "order"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        default: 0
+      - label: "Shopping button label"
+        name: "button_label"
+        widget: "string"
+        required: false
+      - label: "Show on homepage"
+        name: "homepage"
+        widget: "boolean"
+        required: false
+        default: true
+      - label: "SEO title"
+        name: "seo_title"
+        widget: "string"
+        required: false
+      - label: "SEO description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+  - name: "categories"
+    label: "Categories"
+    folder: "content/categories"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Stable ID"
+        name: "id"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Page slug"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Name"
+        name: "title"
+        widget: "string"
+      - label: "Description"
+        name: "description"
+        widget: "text"
+      - label: "Category image"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "Fallback icon name"
+        name: "icon"
+        widget: "string"
+        required: false
+      - label: "Enabled"
+        name: "enabled"
+        widget: "boolean"
+        default: true
+      - label: "Display order"
+        name: "order"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        default: 0
+      - label: "Show on homepage"
+        name: "homepage"
+        widget: "boolean"
+        required: false
+        default: true
+      - label: "SEO title"
+        name: "seo_title"
+        widget: "string"
+        required: false
+      - label: "SEO description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+  - name: "banners"
+    label: "Homepage Banners"
+    folder: "content/banners"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Banner identifier"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Headline"
+        name: "title"
+        widget: "string"
+      - label: "Description"
+        name: "description"
+        widget: "text"
+        required: false
+      - label: "Desktop banner"
+        name: "image"
+        widget: "image"
+      - label: "Mobile banner"
+        name: "mobile_image"
+        widget: "image"
+        required: false
+      - label: "Link"
+        name: "href"
+        widget: "string"
+        required: false
+      - label: "Button text"
+        name: "button"
+        widget: "string"
+        required: false
+      - label: "Placement"
+        name: "placement"
+        widget: "select"
+        options: ["hero", "promo", "store", "category"]
+      - label: "Start time"
+        name: "starts_at"
+        widget: "datetime"
+        required: false
+      - label: "End time"
+        name: "ends_at"
+        widget: "datetime"
+        required: false
+      - label: "Enabled"
+        name: "enabled"
+        widget: "boolean"
+        default: true
+      - label: "Display order"
+        name: "order"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        default: 0
+      - label: "Target store ID"
+        name: "platform_id"
+        widget: "string"
+        required: false
+      - label: "Target category ID"
+        name: "category_id"
+        widget: "string"
+        required: false
+  - name: "settings"
+    label: "Website Settings and FAQ"
+    files:
+      - name: "site"
+        label: "Website Settings"
+        file: "content/settings/site.json"
+        format: "json"
+        fields:
+          - label: "Website name"
+            name: "name"
+            widget: "string"
+          - label: "Tagline"
+            name: "tagline"
+            widget: "string"
+          - label: "Site description"
+            name: "description"
+            widget: "text"
+          - label: "Hero headline"
+            name: "hero_title"
+            widget: "string"
+          - label: "Hero description"
+            name: "hero_description"
+            widget: "text"
+          - label: "Announcement"
+            name: "announcement"
+            widget: "string"
+            required: false
+          - label: "Website logo"
+            name: "logo"
+            widget: "image"
+            required: false
+          - label: "Favicon"
+            name: "favicon"
+            widget: "image"
+            required: false
+          - label: "Contact email"
+            name: "email"
+            widget: "string"
+            required: false
+          - label: "WhatsApp channel URL"
+            name: "whatsapp"
+            widget: "string"
+            required: false
+          - label: "Telegram channel URL"
+            name: "telegram"
+            widget: "string"
+            required: false
+          - label: "Instagram URL"
+            name: "instagram"
+            widget: "string"
+            required: false
+          - label: "Enable blog"
+            name: "blog_enabled"
+            widget: "boolean"
+            default: true
+          - label: "Show sample listings"
+            name: "show_demo"
+            widget: "boolean"
+            default: false
+          - label: "Affiliate disclosure"
+            name: "disclosure"
+            widget: "text"
+          - label: "Contact number"
+            name: "phone"
+            widget: "string"
+            required: false
+          - label: "Business address"
+            name: "address"
+            widget: "text"
+            required: false
+          - label: "Facebook URL"
+            name: "facebook"
+            widget: "string"
+            required: false
+          - label: "Footer introduction"
+            name: "footer_text"
+            widget: "text"
+            required: false
+          - label: "Default SEO title"
+            name: "seo_title"
+            widget: "string"
+            required: false
+          - label: "Default SEO description"
+            name: "seo_description"
+            widget: "text"
+            required: false
+          - label: "Default sharing image"
+            name: "social_image"
+            widget: "image"
+            required: false
+          - label: "Homepage sections in display order"
+            name: "home_sections"
+            widget: "list"
+            required: false
+            hint: "Leave blank for the default sections. Add sections in the order visitors should see them."
+            field:
+              label: "Section"
+              name: "section"
+              widget: "select"
+              options:
+                [
+                  "benefits",
+                  "stores",
+                  "trending",
+                  "categories",
+                  "latest",
+                  "promotions",
+                  "collections",
+                  "how",
+                  "community",
+                  "faq",
+                ]
+      - name: "faq"
+        label: "Frequently Asked Questions"
+        file: "content/settings/faq.json"
+        format: "json"
+        fields:
+          - label: "Questions"
+            name: "items"
+            widget: "list"
+            fields:
+              - label: "Question"
+                name: "question"
+                widget: "string"
+              - label: "Answer"
+                name: "answer"
+                widget: "text"
+  - name: "pages"
+    label: "Legal and Information Pages"
+    folder: "content/pages"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Page slug"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Title"
+        name: "title"
+        widget: "string"
+      - label: "Content"
+        name: "body"
+        widget: "markdown"
+      - label: "Cover image"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "SEO description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+  - name: "blog"
+    label: "Blog Posts"
+    folder: "content/blog"
+    create: true
+    format: "json"
+    identifier_field: "slug"
+    slug: "{{fields.slug}}"
+    fields:
+      - label: "Page slug"
+        name: "slug"
+        widget: "string"
+        hint: "Use lowercase letters, numbers and hyphens. Keep this value when renaming."
+        pattern:
+          [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "Use a lowercase, hyphen-separated identifier.",
+          ]
+      - label: "Title"
+        name: "title"
+        widget: "string"
+      - label: "Content"
+        name: "body"
+        widget: "markdown"
+      - label: "Cover image"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "SEO description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+      - label: "Publication status"
+        name: "status"
+        widget: "select"
+        options: ["draft", "published"]
+        default: "draft"
+      - label: "Publication time"
+        name: "published_at"
+        widget: "datetime"

@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "question": "What is NammaCashback?",
+      "answer": "A shopping discovery website that lists deals and links to retailers."
+    },
+    {
+      "question": "How do affiliate links work?",
+      "answer": "A retailer may pay us a commission when a purchase qualifies under its affiliate programme."
+    },
+    {
+      "question": "Do I purchase products directly from NammaCashback?",
+      "answer": "You complete your purchase on the retailer’s website."
+    },
+    {
+      "question": "Are the displayed prices guaranteed?",
+      "answer": "Check the retailer for the current price, availability and offer terms."
+    },
+    {
+      "question": "Do I need to create an account?",
+      "answer": "You can browse and save deals without an account."
+    },
+    {
+      "question": "Who handles delivery and returns?",
+      "answer": "The retailer handles fulfilment, delivery, returns and customer service."
+    },
+    {
+      "question": "Does NammaCashback provide customer cashback?",
+      "answer": "NammaCashback lists shopping deals and discounts. It does not pay customers cashback."
+    }
+  ]
+}

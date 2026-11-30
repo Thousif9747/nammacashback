@@ -1,0 +1,9 @@
+{
+  "id": "beauty",
+  "slug": "beauty",
+  "title": "Beauty & Care",
+  "description": "Browse beauty & care offers from our shopping platforms.",
+  "icon": "Sparkles",
+  "enabled": true,
+  "order": 5
+}

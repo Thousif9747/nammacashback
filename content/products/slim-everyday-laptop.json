@@ -1,0 +1,23 @@
+{
+  "id": "demo-7",
+  "slug": "slim-everyday-laptop",
+  "title": "Slim Everyday Laptop",
+  "platform_id": "amazon",
+  "category_id": "computers",
+  "image_url": "/images/laptop.webp",
+  "offer_price": 42999,
+  "original_price": 50999,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.amazon.in/",
+  "is_featured": true,
+  "is_trending": true,
+  "status": "active",
+  "published_at": "2025-11-27T09:53:00+05:30",
+  "updated_at": "2025-11-27T09:53:00+05:30",
+  "demo": true
+}

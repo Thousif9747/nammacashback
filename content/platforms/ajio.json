@@ -1,0 +1,12 @@
+{
+  "id": "ajio",
+  "slug": "ajio",
+  "title": "AJIO",
+  "description": "Explore AJIO listings and visit the retailer for current availability.",
+  "website": "https://www.ajio.com/",
+  "domains": [
+    "ajio.com"
+  ],
+  "enabled": true,
+  "order": 3
+}

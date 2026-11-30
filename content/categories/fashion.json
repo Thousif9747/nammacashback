@@ -1,0 +1,9 @@
+{
+  "id": "fashion",
+  "slug": "fashion",
+  "title": "Fashion",
+  "description": "Browse fashion offers from our shopping platforms.",
+  "icon": "Shirt",
+  "enabled": true,
+  "order": 2
+}

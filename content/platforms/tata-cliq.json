@@ -1,0 +1,12 @@
+{
+  "id": "tata-cliq",
+  "slug": "tata-cliq",
+  "title": "Tata CLiQ",
+  "description": "Explore Tata CLiQ listings and visit the retailer for current availability.",
+  "website": "https://www.tatacliq.com/",
+  "domains": [
+    "tatacliq.com"
+  ],
+  "enabled": true,
+  "order": 6
+}

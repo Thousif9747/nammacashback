@@ -1,0 +1,9 @@
+{
+  "id": "appliances",
+  "slug": "appliances",
+  "title": "Appliances",
+  "description": "Browse appliances offers from our shopping platforms.",
+  "icon": "Refrigerator",
+  "enabled": true,
+  "order": 4
+}

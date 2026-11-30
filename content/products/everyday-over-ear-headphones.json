@@ -1,0 +1,23 @@
+{
+  "id": "demo-13",
+  "slug": "everyday-over-ear-headphones",
+  "title": "Everyday Over-Ear Headphones",
+  "platform_id": "amazon",
+  "category_id": "electronics",
+  "image_url": "/images/headphones.webp",
+  "offer_price": 2499,
+  "original_price": 3999,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.amazon.in/",
+  "is_featured": false,
+  "is_trending": false,
+  "status": "active",
+  "published_at": "2025-11-25T09:47:00+05:30",
+  "updated_at": "2025-11-25T09:47:00+05:30",
+  "demo": true
+}

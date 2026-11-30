@@ -1,0 +1,9 @@
+{
+  "id": "other",
+  "slug": "other",
+  "title": "Other Products",
+  "description": "Browse other products offers from our shopping platforms.",
+  "icon": "Grid2X2",
+  "enabled": true,
+  "order": 13
+}

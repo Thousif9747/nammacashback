@@ -1,0 +1,12 @@
+{
+  "id": "nykaa",
+  "slug": "nykaa",
+  "title": "Nykaa",
+  "description": "Explore Nykaa listings and visit the retailer for current availability.",
+  "website": "https://www.nykaa.com/",
+  "domains": [
+    "nykaa.com"
+  ],
+  "enabled": true,
+  "order": 5
+}

@@ -1,0 +1,13 @@
+{
+  "id": "flipkart",
+  "slug": "flipkart",
+  "title": "Flipkart",
+  "description": "Explore Flipkart listings and visit the retailer for current availability.",
+  "website": "https://www.flipkart.com/",
+  "domains": [
+    "flipkart.com",
+    "fkrt.it"
+  ],
+  "enabled": true,
+  "order": 1
+}

@@ -1,0 +1,23 @@
+{
+  "id": "demo-20",
+  "slug": "premium-running-shoes",
+  "title": "Premium Running Shoes",
+  "platform_id": "flipkart",
+  "category_id": "fashion",
+  "image_url": "/images/shoes.webp",
+  "offer_price": 2399,
+  "original_price": 4799,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.flipkart.com/",
+  "is_featured": false,
+  "is_trending": false,
+  "status": "active",
+  "published_at": "2025-11-24T09:40:00+05:30",
+  "updated_at": "2025-11-24T09:40:00+05:30",
+  "demo": true
+}

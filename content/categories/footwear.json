@@ -1,0 +1,9 @@
+{
+  "id": "footwear",
+  "slug": "footwear",
+  "title": "Footwear",
+  "description": "Browse footwear offers from our shopping platforms.",
+  "icon": "Footprints",
+  "enabled": true,
+  "order": 9
+}

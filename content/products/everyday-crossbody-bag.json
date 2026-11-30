@@ -1,0 +1,23 @@
+{
+  "id": "demo-8",
+  "slug": "everyday-crossbody-bag",
+  "title": "Everyday Crossbody Bag",
+  "platform_id": "myntra",
+  "category_id": "fashion",
+  "image_url": "/images/handbag.webp",
+  "offer_price": 1299,
+  "original_price": 1999,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.myntra.com/",
+  "is_featured": true,
+  "is_trending": true,
+  "status": "active",
+  "published_at": "2025-11-27T09:52:00+05:30",
+  "updated_at": "2025-11-27T09:52:00+05:30",
+  "demo": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "home-kitchen",
+  "slug": "home-kitchen",
+  "title": "Home & Kitchen",
+  "description": "Browse home & kitchen offers from our shopping platforms.",
+  "icon": "CookingPot",
+  "enabled": true,
+  "order": 3
+}

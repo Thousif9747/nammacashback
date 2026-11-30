@@ -1,0 +1,23 @@
+{
+  "id": "demo-2",
+  "slug": "realme-narzo-70-pro-5g",
+  "title": "realme Narzo 70 Pro 5G",
+  "platform_id": "flipkart",
+  "category_id": "mobiles",
+  "image_url": "/images/phone.webp",
+  "offer_price": 16999,
+  "original_price": 23999,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.flipkart.com/",
+  "is_featured": false,
+  "is_trending": true,
+  "status": "active",
+  "published_at": "2025-11-28T09:58:00+05:30",
+  "updated_at": "2025-11-28T09:58:00+05:30",
+  "demo": true
+}

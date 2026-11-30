@@ -1,0 +1,9 @@
+{
+  "id": "sports",
+  "slug": "sports",
+  "title": "Sports & Fitness",
+  "description": "Browse sports & fitness offers from our shopping platforms.",
+  "icon": "Dumbbell",
+  "enabled": true,
+  "order": 6
+}

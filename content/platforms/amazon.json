@@ -1,0 +1,14 @@
+{
+  "id": "amazon",
+  "slug": "amazon",
+  "title": "Amazon",
+  "description": "Explore Amazon listings and visit the retailer for current availability.",
+  "website": "https://www.amazon.in/",
+  "domains": [
+    "amazon.in",
+    "amzn.to",
+    "amzn.in"
+  ],
+  "enabled": true,
+  "order": 0
+}

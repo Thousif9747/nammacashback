@@ -1,0 +1,12 @@
+{
+  "id": "croma",
+  "slug": "croma",
+  "title": "Croma",
+  "description": "Explore Croma listings and visit the retailer for current availability.",
+  "website": "https://www.croma.com/",
+  "domains": [
+    "croma.com"
+  ],
+  "enabled": true,
+  "order": 7
+}

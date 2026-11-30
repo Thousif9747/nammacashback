@@ -1,0 +1,9 @@
+{
+  "id": "computers",
+  "slug": "computers",
+  "title": "Computers & Laptops",
+  "description": "Browse computers & laptops offers from our shopping platforms.",
+  "icon": "Laptop",
+  "enabled": true,
+  "order": 10
+}

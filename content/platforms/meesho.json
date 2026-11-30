@@ -1,0 +1,12 @@
+{
+  "id": "meesho",
+  "slug": "meesho",
+  "title": "Meesho",
+  "description": "Explore Meesho listings and visit the retailer for current availability.",
+  "website": "https://www.meesho.com/",
+  "domains": [
+    "meesho.com"
+  ],
+  "enabled": true,
+  "order": 4
+}

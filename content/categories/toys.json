@@ -1,0 +1,9 @@
+{
+  "id": "toys",
+  "slug": "toys",
+  "title": "Toys & Baby",
+  "description": "Browse toys & baby offers from our shopping platforms.",
+  "icon": "Baby",
+  "enabled": true,
+  "order": 8
+}

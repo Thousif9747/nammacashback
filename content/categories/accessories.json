@@ -1,0 +1,9 @@
+{
+  "id": "accessories",
+  "slug": "accessories",
+  "title": "Accessories",
+  "description": "Browse accessories offers from our shopping platforms.",
+  "icon": "Watch",
+  "enabled": true,
+  "order": 12
+}

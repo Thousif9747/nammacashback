@@ -1,0 +1,23 @@
+{
+  "id": "demo-6",
+  "slug": "compact-digital-air-fryer",
+  "title": "Compact Digital Air Fryer",
+  "platform_id": "flipkart",
+  "category_id": "appliances",
+  "image_url": "/images/air-fryer.webp",
+  "offer_price": 4999,
+  "original_price": 7499,
+  "show_price": true,
+  "description": "Illustrative listing for previewing the shopping experience. Browse the retailer for current products and prices.",
+  "highlights": [
+    "Sample listing",
+    "Retailer link opens directly"
+  ],
+  "affiliate_url": "https://www.flipkart.com/",
+  "is_featured": true,
+  "is_trending": true,
+  "status": "active",
+  "published_at": "2025-11-27T09:54:00+05:30",
+  "updated_at": "2025-11-27T09:54:00+05:30",
+  "demo": true
+}

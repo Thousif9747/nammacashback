@@ -1,0 +1,9 @@
+{
+  "id": "books",
+  "slug": "books",
+  "title": "Books & Stationery",
+  "description": "Browse books & stationery offers from our shopping platforms.",
+  "icon": "BookOpen",
+  "enabled": true,
+  "order": 7
+}

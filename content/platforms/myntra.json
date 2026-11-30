@@ -1,0 +1,12 @@
+{
+  "id": "myntra",
+  "slug": "myntra",
+  "title": "Myntra",
+  "description": "Explore Myntra listings and visit the retailer for current availability.",
+  "website": "https://www.myntra.com/",
+  "domains": [
+    "myntra.com"
+  ],
+  "enabled": true,
+  "order": 2
+}

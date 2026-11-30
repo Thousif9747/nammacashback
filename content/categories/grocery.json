@@ -1,0 +1,9 @@
+{
+  "id": "grocery",
+  "slug": "grocery",
+  "title": "Grocery",
+  "description": "Browse grocery offers from our shopping platforms.",
+  "icon": "Apple",
+  "enabled": true,
+  "order": 11
+}

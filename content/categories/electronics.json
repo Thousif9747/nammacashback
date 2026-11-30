@@ -1,0 +1,9 @@
+{
+  "id": "electronics",
+  "slug": "electronics",
+  "title": "Electronics",
+  "description": "Browse electronics offers from our shopping platforms.",
+  "icon": "Headphones",
+  "enabled": true,
+  "order": 1
+}
