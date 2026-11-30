@@ -1,8 +1,11 @@
-# GitHub repository and branch are set during deployment.
+# DecapBridge handles editor sign-in and writes to the connected repository.
 backend:
-  name: "github"
+  name: "git-gateway"
   repo: "Thousif9747/nammacashback"
   branch: "main"
+  identity_url: "https://auth.decapbridge.com/sites/92074d14-0271-4a3c-b2ce-ac33a540d0ae"
+  gateway_url: "https://gateway.decapbridge.com"
+site_url: "https://nammacashback.netlify.app"
 local_backend: true
 publish_mode: "editorial_workflow"
 media_folder: "public/uploads"
